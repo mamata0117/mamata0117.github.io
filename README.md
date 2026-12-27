@@ -17,7 +17,7 @@ Open `index.html` in a browser.
 
 ## Change the links
 
-Each outside link in `index.html` has a `LINK:` comment above it. To change one, edit the address after `href=`.
+Each outside link in `index.html` has a `LINK:` comment above it. To change one, edit the address after `href=`. Outside links open in a new tab because they have `target="_blank"`.
 
 ## Change the design
 
