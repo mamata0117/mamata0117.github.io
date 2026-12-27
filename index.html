@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mamata Poudel | Making machines think and people feel</title>
+  <meta name="description" content="Portfolio of Mamata Poudel, a computer engineering student at Khwopa Engineering College, Kathmandu, who also writes stories, poetry, and articles.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400..600&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="top">
+  <header>
+    <a class="logo" href="#top" aria-label="Mamata Poudel, back to top">Mamata Poudel</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <section id="top" class="hero">
+      <div>
+        <h1>Hi, I’m Mamata.</h1>
+        <p class="line">Making machines think and people feel.</p>
+        <p class="sub">I write code. I write stories. Both have plots and bugs.</p>
+        <div class="buttons">
+          <a class="button" href="#projects">View projects</a>
+          <a class="button ghost" href="#writing">Read my writing</a>
+        </div>
+      </div>
+      <!-- Laptop drawing. The code on its screen is the text below. -->
+      <svg class="laptop" viewBox="0 0 640 420" aria-hidden="true">
+        <rect class="lid" x="70" y="8" width="500" height="340" rx="16"/>
+        <rect class="screen" x="86" y="24" width="468" height="308" rx="4"/>
+        <path class="bar" d="M86 28q0-4 4-4h460q4 0 4 4v32H86z"/>
+        <path class="split" d="M86 184h468"/>
+        <g class="file"><text x="108" y="48">story.py</text><text x="108" y="212">main.cpp</text></g>
+        <g class="code">
+          <text x="108" y="102"><tspan class="fn">print</tspan>(<tspan class="str">"I write code."</tspan>)</text>
+          <text x="108" y="138"><tspan class="fn">print</tspan>(<tspan class="str">"I write stories."</tspan>)</text>
+          <text x="108" y="254"><tspan class="fn">cout</tspan> &lt;&lt; <tspan class="str">"Both have plots"</tspan></text>
+          <text x="108" y="290">     &lt;&lt; <tspan class="str">" and bugs."</tspan>;</text>
+        </g>
+        <path class="base" d="M10 348h620v14q0 22-24 22H34q-24 0-24-22z"/>
+        <path class="notch" d="M262 348h116q-2 12-14 12h-88q-12 0-14-12z"/>
+      </svg>
+    </section>
+
+  </div>
+
+  <main id="main" tabindex="-1">
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="feature dark reveal">
+        <div>
+          <h3>Smart Campus Management System</h3>
+          <p class="stack">Python, Django, PostgreSQL</p>
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <path class="b" d="M62 92v46q0 22 58 22t58-22V92z"/>
+            <path class="w" d="M120 26l104 48-104 48L16 74z"/>
+            <path class="n" d="M120 74l78 18v44"/>
+            <path class="y" d="M190 134h16l5 32h-26z"/>
+          </svg>
+        </div>
+        <div>
+          <p>A web app for running a college, with separate dashboards for students, teachers, and administrators.</p>
+          <ul>
+            <li>Take and track attendance</li>
+            <li>Enter, review, and publish results</li>
+            <li>Manage fees and payments</li>
+            <li>Keep student and teacher records</li>
+          </ul>
+          <!-- LINK: Smart Campus Management System repository -->
+          <a class="link" href="https://github.com/mamata0117/SmartCampusManagementSystem" aria-label="View Smart Campus Management System on GitHub">View on GitHub</a>
+        </div>
+      </article>
+      <div class="list">
+        <article class="reveal">
+          <h3>Vehicle Rental System</h3>
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <path class="w" d="M20 152h200" />
+            <path class="b" d="M28 136v-30q0-10 12-13l28-7 24-30q6-8 16-8h40q10 0 17 7l28 30 14 5q9 4 9 14v32z"/>
+            <path class="w" d="M84 84l19-23q3-4 8-4h14v27zM137 57h11q5 0 9 4l21 23h-41z"/>
+            <path class="y" d="M30 106h16v13H29zM200 103h15v13h-15z"/>
+            <circle class="k" cx="72" cy="137" r="20"/><circle class="w" cx="72" cy="137" r="8"/>
+            <circle class="k" cx="172" cy="137" r="20"/><circle class="w" cx="172" cy="137" r="8"/>
+          </svg>
+          <p class="stack">C++</p>
+          <p>A console program where customers book vehicles, drivers accept or reject the bookings, and admins manage the fleet.</p>
+          <!-- LINK: Vehicle Rental System repository -->
+          <a class="link" href="https://github.com/mamata0117/VehicleRentalSystem" aria-label="View Vehicle Rental System on GitHub">View on GitHub</a>
+        </article>
+        <article class="reveal">
+          <h3>The Last Bell</h3>
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <path class="y" d="M110 36q-4-18 10-18t10 18"/>
+            <path class="k" d="M100 142q2 24 20 24t20-24z"/>
+            <path class="y" d="M120 34c-34 0-46 26-47 54-1 26-7 40-21 54h136c-14-14-20-28-21-54-1-28-13-54-47-54z"/>
+            <path class="n" d="M93 84q2-22 15-30M36 62q-14 24-6 50M204 62q14 24 6 50"/>
+            <path class="k" d="M98 98q10-10 18 0-8 9-18 0zM126 98q10-10 18 0-8 9-18 0z"/>
+          </svg>
+          <p class="stack">Ren’Py, Python</p>
+          <p>A horror mystery game where students uncover the secrets behind disappearances at their school.</p>
+          <!-- LINK: The Last Bell repository -->
+          <a class="link" href="https://github.com/mamata0117/TheLastBell" aria-label="View The Last Bell on GitHub">View on GitHub</a>
+        </article>
+        <article class="reveal">
+          <h3>Password Strength Checker</h3>
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <path class="n fat" d="M88 84V60q0-34 32-34t32 34v24"/>
+            <rect class="y" x="68" y="80" width="104" height="72" rx="12"/>
+            <path class="k" d="M112 119q-8-5-4-14 4-7 12-7t12 7q4 9-4 14l4 17h-24z"/>
+            <rect class="r" x="60" y="166" width="36" height="11" rx="5"/><rect class="y" x="102" y="166" width="36" height="11" rx="5"/><rect class="o" x="144" y="166" width="36" height="11" rx="5"/>
+          </svg>
+          <p class="stack">Python</p>
+          <p>A command-line program that rates a password as Weak, Medium, or Strong, and can generate a strong one.</p>
+          <!-- LINK: Password Strength Checker repository -->
+          <a class="link" href="https://github.com/mamata0117/PasswordStrengthChecker-" aria-label="View Password Strength Checker on GitHub">View on GitHub</a>
+        </article>
+        <article class="reveal">
+          <h3>Python Projects</h3>
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <rect class="w" x="34" y="28" width="140" height="106" rx="10"/>
+            <path class="k" d="M34 52V38q0-10 10-10h120q10 0 10 10v14z"/>
+            <path class="n" d="M52 74l16 13-16 13M80 102h32"/>
+            <g transform="rotate(12 170 128)"><rect class="y" x="134" y="92" width="72" height="72" rx="14"/><g class="dot"><circle cx="152" cy="110" r="6"/><circle cx="188" cy="110" r="6"/><circle cx="170" cy="128" r="6"/><circle cx="152" cy="146" r="6"/><circle cx="188" cy="146" r="6"/></g></g>
+          </svg>
+          <p class="stack">Python</p>
+          <p>Small programs, including a quiz game, a number guessing game, a to-do list, and a calculator.</p>
+          <!-- LINK: Python Projects repository -->
+          <a class="link" href="https://github.com/mamata0117/PythonProjects" aria-label="View Python Projects on GitHub">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="split-row">
+      <h2>Skills</h2>
+      <dl class="reveal">
+        <div><dt>Programming</dt><dd>Python, C, C++</dd></div>
+        <div><dt>Web</dt><dd>HTML, CSS</dd></div>
+        <div><dt>Design</dt><dd>Canva</dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="split-row">
+      <h2>About</h2>
+      <p class="lead reveal">I’m Mamata, a computer engineering student at Khwopa Engineering College, Kathmandu. I code, and I write stories, poetry, and articles.</p>
+    </section>
+
+    <section id="writing" class="writing">
+      <div class="inner split-row">
+        <h2>Writing</h2>
+        <div class="reveal">
+          <svg class="sticker" viewBox="0 0 240 190" aria-hidden="true">
+            <path class="b" d="M16 44h208v126H16z"/>
+            <path class="w" d="M120 50Q76 28 28 42v114q50-12 92 8 42-20 92-8V42q-48-14-92 8z"/>
+            <path class="n" d="M120 50v114M46 72q28-6 54 3M46 98q28-6 54 3M46 124q24-5 42 0"/>
+            <g transform="rotate(38 176 78)"><path class="y" d="M164 8h24v92h-24z"/><path class="r" d="M164 8q0-12 12-12t12 12v12h-24z"/><path class="w" d="M164 100h24l-12 28z"/></g>
+          </svg>
+          <p class="forms">Stories, poetry, and articles.</p>
+          <!-- LINK: Medium profile -->
+          <a class="button" href="https://medium.com/@InsideTheAtmosphere">Read my writing on Medium</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="split-row dark">
+      <h2>Contact</h2>
+      <ul class="buttons">
+        <!-- LINK: GitHub profile -->
+        <li><a class="button" href="https://github.com/mamata0117">GitHub</a></li>
+        <!-- LINK: Medium profile -->
+        <li><a class="button ghost" href="https://medium.com/@InsideTheAtmosphere">Medium</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
